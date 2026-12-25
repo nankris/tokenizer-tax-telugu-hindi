@@ -1,0 +1,9 @@
+{
+  "entries_checked": 462,
+  "text_numeric_occurrences": 269,
+  "numeric_mismatches_fixed": 0,
+  "starting_sha256": "2bd59c6ea46767ddf8e19e1e5be94c3dfca248d2549697ac1fec3b6d171bdae4",
+  "final_sha256": "5126d05dc3a99045617a79da02a46b22935012b62f5eb9af0d3fac49bded5782",
+  "word_count_whitespace": 1042,
+  "subtitle_characters": 140
+}

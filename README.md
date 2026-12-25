@@ -69,3 +69,19 @@ $PY scripts/03_analyze.py         # bootstrap CIs -> results/*.json + chart.png
 - Prediction, written now: H1 PROVEN. H2 INCONCLUSIVE or narrowly PROVEN. Indic-focused (Sarvam) and ≥200k-vocab tokenizers (o200k, Gemma-3) come in under 2×, and legacy 100-150k vocabularies come in over 5×.
 - Headline will be the **range and the two clusters**, not the median.
 - Outputs go in [`results/flores-rerun/`](results/flores-rerun/). The original run's files are untouched.
+
+## Further diagnostics
+
+[Tokenizer diagnostics](tokenizer-diagnostics/README.md) adds a controlled tokenizer swap, UTF-8 byte decomposition, NFC check, common-denominator comparison and sentence-length sensitivity. The strict length criterion fails for o200k's shorter-sentence groups, despite its below-2x aggregate. These findings supersede blanket per-prompt and proportional-cost interpretations in the historical writeup. Equal counts do not establish tokenizer identity. See [issues found](issues-found/README.md).
+
+[Individual-sentence budget risk](sentence-budget-risk/README.md) quantifies the distribution hidden by corpus averages: o200k exceeds twice the aligned English count on 39.25% of sentences (95% Wilson interval 37.02–41.52%), despite a 1.94x aggregate ratio. This is a diagnostic on the same formal translations, not a production-traffic estimate.
+
+## Dependence sensitivity and numerical verification
+
+The [contiguous-block control](dependence-sensitivity/README.md) checks whether local sentence dependence changes the below-double o200k average or substantial above-double sentence share. Both conclusions survive block lengths 5, 10 and 20; this does not establish document-level or deployment uncertainty.
+
+The [number audit](verification/number_audit_2026-10-26.md) traces publication numbers and figures to saved inputs and recomputations. No numerical mismatches were found. Original results remain intact.
+
+## November replication and extension
+
+[replication-nov/](replication-nov/README.md) repeats the FLORES-200 token counts (same 1,809-sentence slice) and adds a frozen 71-item code-mixed set (romanized Tenglish and Hinglish) plus a post-hoc German control. The FLORES files for the eight languages used are included under `replication-nov/data/flores200_dataset/`; German files are in `replication-nov/data/flores_deu/`. Reproduce from `replication-nov/` with `python3 scripts/count_tokens.py`, `python3 scripts/analyze.py` and `python3 scripts/charts.py` (needs transformers and tiktoken).

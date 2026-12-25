@@ -1,0 +1,71 @@
+{
+  "results": {
+    "o200k_base": {
+      "n": 20,
+      "exceedances": 6,
+      "fraction": 0.3,
+      "wilson95": [
+        0.1454772448676043,
+        0.5189728183535235
+      ],
+      "median": 1.8867521367521367,
+      "percentile95": 2.7018939393939396,
+      "corpus_ratio": 1.9260628465804066
+    },
+    "Sarvam-1": {
+      "n": 20,
+      "exceedances": 0,
+      "fraction": 0.0,
+      "wilson95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "median": 1.1398442569759895,
+      "percentile95": 1.7400641025641028,
+      "corpus_ratio": 1.1951219512195121
+    },
+    "Gemma-3-1B": {
+      "n": 20,
+      "exceedances": 7,
+      "fraction": 0.35,
+      "wilson95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ],
+      "median": 1.8452380952380953,
+      "percentile95": 2.469318181818182,
+      "corpus_ratio": 1.8499095840867992
+    },
+    "Qwen3-1.7B": {
+      "n": 20,
+      "exceedances": 20,
+      "fraction": 1.0,
+      "wilson95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "median": 6.430501930501931,
+      "percentile95": 10.673863636363638,
+      "corpus_ratio": 6.895017793594306
+    },
+    "cl100k_base": {
+      "n": 20,
+      "exceedances": 20,
+      "fraction": 1.0,
+      "wilson95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "median": 7.943650793650794,
+      "percentile95": 12.492803030303032,
+      "corpus_ratio": 8.284132841328413
+    }
+  },
+  "rule_passed": true,
+  "seconds": 0.02142184599506436,
+  "peak_rss_kib": 129188,
+  "environment": {
+    "python": "3.12.15",
+    "numpy": "2.5.4"
+  }
+}

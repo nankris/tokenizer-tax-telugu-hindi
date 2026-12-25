@@ -1,0 +1,20 @@
+German sentences: 1809
+o200k_base ok 0.268s mean=33.859
+cl100k_base ok 0.093s mean=41.408
+Qwen3-0.6B ok 6.917s mean=41.390
+Qwen3-1.7B ok 0.569s mean=41.390
+Qwen3-4B-Instruct-2507 ok 0.568s mean=41.390
+Gemma-3-1B ok 1.413s mean=34.584
+Gemma-2-2B ok 0.819s mean=32.688
+Llama-3.2-1B ok 1.074s mean=41.292
+[transformers] The tokenizer you are loading from 'unsloth/Mistral-Nemo-Instruct-2407' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Mistral-Nemo ok 1.009s mean=34.999
+DeepSeek-V3 ok 0.644s mean=39.388
+gpt-oss ok 1.581s mean=33.859
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+Phi-4-mini ok 1.05s mean=33.859
+Sarvam-1 ok 0.318s mean=66.100
+SmolLM3-3B ok 1.035s mean=41.292
+Granite-3.3-2B ok 0.341s mean=50.982
+utf8-bytes ok 0.0s mean=151.167
+done

@@ -1,0 +1,17 @@
+{
+  "data/sentences.json": "e4dc8cd4f99e91f61d56cac82109209c83174a81a1a5a64345a4fc365095568e",
+  "results/token_counts.csv": "edeb853360fd07d63d82f649eb2df3cd556fdaa29a45454bee24037f4152e1e6",
+  "results/flores-rerun/counts_DeepSeek-V3.json": "34f2ee80b39797c4121de50f7c4dd2071bcace375c54b74bbbdbde1107b8452f",
+  "results/flores-rerun/counts_Gemma-2-2B.json": "1bb64beeff7858766d98b276434b3949b068e2068be648bbb0faf843cfe751f3",
+  "results/flores-rerun/counts_Gemma-3-1B.json": "ef193e328d056da4fbef0a7d88ba85fff09119106f3a53a084aa31903d0501b3",
+  "results/flores-rerun/counts_Granite-3.3-2B.json": "434bbb7a9ab3c865ba984fca2605c8bdf79641e244bf8470bb100f7e9748a169",
+  "results/flores-rerun/counts_Llama-3.2-1B.json": "e5208242447d13c5ff0db1742a443997e83b6f07f538aa6a74dfc8145cd988d2",
+  "results/flores-rerun/counts_Mistral-Nemo.json": "9a2d7632bb398a6715587ccddbb29f4c9e079467cedf2ea5c4e434e145cb3ecf",
+  "results/flores-rerun/counts_Phi-4-mini.json": "b66d9a680afa95021bb9f120e6e1f710c3e7c3560681d3f187b596267ad7f00c",
+  "results/flores-rerun/counts_Qwen3-1.7B.json": "9f3043b8d837e62df1019121ca790678d9528b155cf54f244ca1db90b9caabc7",
+  "results/flores-rerun/counts_Sarvam-1.json": "48e1242aee115d95bfc94d16d01fae61717a61fb7b6eee64acc560b604563515",
+  "results/flores-rerun/counts_SmolLM3-3B.json": "1fe7022f78e61ac98358d96b5af5ae1fe1db26d33c20496f9e29f4db2b40cbd7",
+  "results/flores-rerun/counts_cl100k_base.json": "ac02d85f1414546eadd7798458ffab0b01d85a26f69bdd7c94a811782b201036",
+  "results/flores-rerun/counts_gpt-oss.json": "aaeb60d4eb8d15769cd9c794db210fd670a761bbcb4c1cdc097fba34174c84f4",
+  "results/flores-rerun/counts_o200k_base.json": "fbcccd570fa645e839b625a3df850dce26756e03c876332c8f7ae4f60c5fb0d4"
+}

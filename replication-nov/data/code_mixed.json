@@ -1,0 +1,656 @@
+{
+  "title": "Hand-written 5-way parallel code-mixed set",
+  "n": 71,
+  "created_ist": "2026-11-10 16:42 IST",
+  "note": "Original sentences written for this experiment before any token counts. Same meaning in English, formal Telugu script, formal Hindi (Devanagari), romanized Tenglish, and romanized Hinglish. Informal, Hyderabad-daily register. Not from FLORES.",
+  "fields": [
+    "id",
+    "domain",
+    "en",
+    "te",
+    "hi",
+    "tenglish",
+    "hinglish"
+  ],
+  "items": [
+    {
+      "domain": "daily",
+      "en": "I need to recharge my phone before the meeting.",
+      "te": "సమావేశానికి ముందు నా ఫోన్‌ను రీఛార్జ్ చేయాలి.",
+      "hi": "मीटिंग से पहले मुझे अपना फ़ोन रिचार्ज करना है।",
+      "tenglish": "Meeting ki mundu na phone recharge cheyali.",
+      "hinglish": "Meeting se pehle mujhe apna phone recharge karna hai.",
+      "id": "cm-001"
+    },
+    {
+      "domain": "daily",
+      "en": "The water tanker did not come to the apartment today.",
+      "te": "ఈరోజు అపార్ట్‌మెంట్‌కు వాటర్ ట్యాంకర్ రాలేదు.",
+      "hi": "आज अपार्टमेंट में वाटर टैंकर नहीं आया।",
+      "tenglish": "Ivroju apartment ki water tanker raaledu.",
+      "hinglish": "Aaj apartment mein water tanker nahi aaya.",
+      "id": "cm-002"
+    },
+    {
+      "domain": "daily",
+      "en": "Please switch on the washing machine after 8 PM, when the power cut ends.",
+      "te": "రాత్రి 8 గంటల తర్వాత, కరెంట్ కట్ అయిన తర్వాత వాషింగ్ మిషన్ ఆన్ చేయండి.",
+      "hi": "रात 8 बजे के बाद, जब पावर कट खत्म हो जाए, तो वॉशिंग मशीन चालू कर देना।",
+      "tenglish": "Night 8 after, power cut aypoyaka washing machine on cheyandi.",
+      "hinglish": "Raat 8 baje ke baad, power cut khatam hone ke baad washing machine on kar dena.",
+      "id": "cm-003"
+    },
+    {
+      "domain": "daily",
+      "en": "I missed the 7:40 local train and now I am waiting for the next one.",
+      "te": "నేను 7:40 లోకల్ ట్రైన్ మిస్ అయ్యాను, ఇప్పుడు తర్వాతి ట్రైన్ కోసం ఎదురు చూస్తున్నాను.",
+      "hi": "मेरी 7:40 लोकल ट्रेन छूट गई, अब मैं अगली ट्रेन का इंतज़ार कर रहा हूँ।",
+      "tenglish": "Nenu 7:40 local train miss ayyanu, ippudu next train kosam wait chestunna.",
+      "hinglish": "Meri 7:40 local train chhoot gayi, ab main next train ka wait kar raha hoon.",
+      "id": "cm-004"
+    },
+    {
+      "domain": "daily",
+      "en": "Can you send the OTP? The app is asking for it again.",
+      "te": "OTP పంపగలరా? యాప్ మళ్లీ అడుగుతోంది.",
+      "hi": "OTP भेज सकते हो? ऐप फिर से माँग रहा है।",
+      "tenglish": "OTP pampagalara? App malli adugutundi.",
+      "hinglish": "OTP bhej sakte ho? App phir se maang raha hai.",
+      "id": "cm-005"
+    },
+    {
+      "domain": "daily",
+      "en": "The lift is not working, so I am taking the stairs to the fifth floor.",
+      "te": "లిఫ్ట్ పనిచేయడం లేదు, కాబట్టి ఐదవ అంతస్తుకు మెట్లు ఎక్కుతున్నాను.",
+      "hi": "लिफ्ट खराब है, इसलिए मैं पाँचवीं मंज़िल सीढ़ियों से जा रहा हूँ।",
+      "tenglish": "Lift panicheyatam ledu, kabatti fifth floor ki stairs ekkutunna.",
+      "hinglish": "Lift kharab hai, isliye main fifth floor seedhiyon se ja raha hoon.",
+      "id": "cm-006"
+    },
+    {
+      "domain": "daily",
+      "en": "Don't forget to carry an umbrella. The forecast says heavy rain after lunch.",
+      "te": "గొడుగు తీసుకెళ్లడం మర్చిపోకండి. లంచ్ తర్వాత భారీ వర్షం పడుతుందని ఫోర్‌కాస్ట్ చెబుతోంది.",
+      "hi": "छाता ले जाना मत भूलना। फोरकास्ट कह रहा है कि लंच के बाद भारी बारिश होगी।",
+      "tenglish": "Godugu teesukelladam marchipokandi. Lunch tarvata heavy rain vastundi ani forecast cheptundi.",
+      "hinglish": "Chhata le jaana mat bhoolna. Forecast keh raha hai ki lunch ke baad heavy rain hogi.",
+      "id": "cm-007"
+    },
+    {
+      "domain": "daily",
+      "en": "The gas cylinder is almost empty. We should book a refill today.",
+      "te": "గ్యాస్ సిలిండర్ దాదాపు ఖాళీ అయింది. ఈరోజే రీఫిల్ బుక్ చేయాలి.",
+      "hi": "गैस सिलेंडर लगभग खाली है। आज ही रिफिल बुक कर देना चाहिए।",
+      "tenglish": "Gas cylinder daadaapu empty ayindi. Ivroje refill book cheyali.",
+      "hinglish": "Gas cylinder lagbhag khali hai. Aaj hi refill book kar dena chahiye.",
+      "id": "cm-008"
+    },
+    {
+      "domain": "daily",
+      "en": "Our maid is on leave this week, so we have to clean the house ourselves.",
+      "te": "ఈ వారం మేడ్ సెలవులో ఉంది, కాబట్టి ఇల్లు మనమే శుభ్రం చేసుకోవాలి.",
+      "hi": "इस हफ़्ते मेड छुट्टी पर है, इसलिए घर हमें खुद साफ़ करना होगा।",
+      "tenglish": "Ee week maid leave lo undi, kabatti illu maname clean chesukovali.",
+      "hinglish": "Is hafte maid chhutti par hai, isliye ghar humein khud clean karna hoga.",
+      "id": "cm-009"
+    },
+    {
+      "domain": "daily",
+      "en": "I parked the scooter near the tea stall. Here is the key.",
+      "te": "టీ స్టాల్ దగ్గర స్కూటర్ పార్క్ చేశాను. కీ ఇదిగో.",
+      "hi": "मैंने स्कूटर को टी स्टॉल के पास पार्क किया है। चाबी ये रही।",
+      "tenglish": "Tea stall daggara scooter park chesanu. Key idigo.",
+      "hinglish": "Maine scooter ko tea stall ke paas park kiya hai. Key ye rahi.",
+      "id": "cm-010"
+    },
+    {
+      "domain": "food",
+      "en": "Let's order biryani from the usual place. Get one extra raita.",
+      "te": "అలవాటు ఉన్న చోటి నుంచి బిర్యానీ ఆర్డర్ చేద్దాం. అదనంగా ఒక రైతా తీసుకో.",
+      "hi": "आम वाली जगह से बिरयानी ऑर्डर करते हैं। एक एक्स्ट्रा रायता भी ले लेना।",
+      "tenglish": "Alavaatu unna place nunchi biryani order cheddam. Extra oka raita teesuko.",
+      "hinglish": "Usual jagah se biryani order karte hain. Ek extra raita bhi le lena.",
+      "id": "cm-011"
+    },
+    {
+      "domain": "food",
+      "en": "This chai is too sweet. Next time tell them less sugar.",
+      "te": "ఈ చాయ్ చాలా తీపిగా ఉంది. తర్వాత సారి తక్కువ చక్కెర అని చెప్పు.",
+      "hi": "यह चाय बहुत मीठी है। अगली बार उनसे कम शुगर रखने को कहना।",
+      "tenglish": "Ee chai chaala sweet ga undi. Next time less sugar ani cheppu.",
+      "hinglish": "Yeh chai bahut meethi hai. Agli baar unse less sugar rakhne ko kehna.",
+      "id": "cm-012"
+    },
+    {
+      "domain": "food",
+      "en": "The tiffin center is closed on Mondays, so we will have breakfast at home.",
+      "te": "టిఫిన్ సెంటర్ సోమవారాల్లో మూసి ఉంటుంది, కాబట్టి నాస్తా ఇంట్లోనే చేసుకుంటాం.",
+      "hi": "टिफिन सेंटर सोमवार को बंद रहता है, इसलिए नाश्ता घर पर ही करेंगे।",
+      "tenglish": "Tiffin center Monday na close untundi, kabatti breakfast intlone chesukuntam.",
+      "hinglish": "Tiffin center somwar ko band rehta hai, isliye breakfast ghar par hi karenge.",
+      "id": "cm-013"
+    },
+    {
+      "domain": "food",
+      "en": "I am trying to cut oil, so please make the curry with less masala.",
+      "te": "నేను నూనె తగ్గించడానికి ప్రయత్నిస్తున్నాను, కాబట్టి కూరను తక్కువ మసాలాతో చేయండి.",
+      "hi": "मैं तेल कम कर रहा हूँ, इसलिए सब्ज़ी कम मसाले में बनाना।",
+      "tenglish": "Nenu oil tagginchadani try chestunna, kabatti curry ni less masala tho cheyandi.",
+      "hinglish": "Main oil kam kar raha hoon, isliye sabzi kam masale mein banana.",
+      "id": "cm-014"
+    },
+    {
+      "domain": "food",
+      "en": "The filter coffee at this stall is better than the cafe near the office.",
+      "te": "ఈ స్టాల్ లోని ఫిల్టర్ కాఫీ ఆఫీసు దగ్గరి కేఫ్ కంటే బాగుంటుంది.",
+      "hi": "इस स्टॉल की फ़िल्टर कॉफ़ी ऑफिस के पास वाले कैफ़े से बेहतर है।",
+      "tenglish": "Ee stall lo filter coffee office daggari cafe kante baaguntundi.",
+      "hinglish": "Is stall ki filter coffee office ke paas wale cafe se better hai.",
+      "id": "cm-015"
+    },
+    {
+      "domain": "food",
+      "en": "We should pack dinner now, otherwise the rice will get cold.",
+      "te": "ఇప్పుడే డిన్నర్ ప్యాక్ చేయాలి, లేకపోతే అన్నం చల్లబడుతుంది.",
+      "hi": "डिनर अभी पैक कर लेना चाहिए, नहीं तो चावल ठंडे हो जाएँगे।",
+      "tenglish": "Ippude dinner pack cheyali, lekapothe annam cold avuthundi.",
+      "hinglish": "Dinner abhi pack kar lena chahiye, nahi to chawal thande ho jayenge.",
+      "id": "cm-016"
+    },
+    {
+      "domain": "food",
+      "en": "Is this chutney spicy? I cannot eat very hot food today.",
+      "te": "ఈ చట్నీ కారంగా ఉందా? ఈరోజు నాకు చాలా కారం సరిపోదు.",
+      "hi": "यह चटनी तीखी है क्या? आज मैं ज़्यादा तीखा नहीं खा सकता।",
+      "tenglish": "Ee chutney karam ga unda? Ivroju naku chaala spicy saripodu.",
+      "hinglish": "Yeh chutney teekhi hai kya? Aaj main zyada spicy nahi kha sakta.",
+      "id": "cm-017"
+    },
+    {
+      "domain": "food",
+      "en": "Get two litres of milk from the booth. The packet at home is over.",
+      "te": "బూత్ నుంచి రెండు లీటర్ల పాలు తీసుకురా. ఇంట్లో ప్యాకెట్ అయిపోయింది.",
+      "hi": "बूथ से दो लीटर दूध ले आना। घर का पैकेट खत्म हो गया है।",
+      "tenglish": "Booth nunchi rendu litres milk teesukura. Intlo packet aypoyindi.",
+      "hinglish": "Booth se do litre doodh le aana. Ghar ka packet khatam ho gaya hai.",
+      "id": "cm-018"
+    },
+    {
+      "domain": "travel",
+      "en": "The cab driver is stuck at the signal. He will reach in ten minutes.",
+      "te": "క్యాబ్ డ్రైవర్ సిగ్నల్ వద్ద ఇరుక్కుపోయాడు. పది నిమిషాల్లో చేరుతాడు.",
+      "hi": "कैब ड्राइवर सिग्नल पर अटका है। दस मिनट में पहुँच जाएगा।",
+      "tenglish": "Cab driver signal vadda irukkupoyadu. Padi minutes lo vastadu.",
+      "hinglish": "Cab driver signal par atka hai. Das minute mein pahunch jayega.",
+      "id": "cm-019"
+    },
+    {
+      "domain": "travel",
+      "en": "Please drop me at the metro station, not at the mall entrance.",
+      "te": "నన్ను మాల్ గేట్ వద్ద కాకుండా మెట్రో స్టేషన్ వద్ద దింపండి.",
+      "hi": "मुझे मॉल एंट्रेंस पर नहीं, मेट्रो स्टेशन पर उतारना।",
+      "tenglish": "Nannu mall gate vadda kaakunda metro station vadda dimpandi.",
+      "hinglish": "Mujhe mall entrance par nahi, metro station par utarna.",
+      "id": "cm-020"
+    },
+    {
+      "domain": "travel",
+      "en": "I booked a window seat on the 6 AM bus to Vijayawada.",
+      "te": "విజయవాడకు ఉదయం 6 గంటల బస్సులో విండో సీటు బుక్ చేశాను.",
+      "hi": "मैंने विजयवाड़ा के लिए सुबह 6 बजे की बस में विंडो सीट बुक की है।",
+      "tenglish": "Vijayawada ki morning 6 bus lo window seat book chesanu.",
+      "hinglish": "Maine Vijayawada ke liye subah 6 baje ki bus mein window seat book ki hai.",
+      "id": "cm-021"
+    },
+    {
+      "domain": "travel",
+      "en": "There is a huge traffic jam near the flyover because of road work.",
+      "te": "రోడ్డు పనుల వల్ల ఫ్లైఓవర్ దగ్గర భారీ ట్రాఫిక్ జామ్ ఉంది.",
+      "hi": "रोड वर्क की वजह से फ्लाईओवर के पास बहुत भारी ट्रैफ़िक जाम है।",
+      "tenglish": "Road works valla flyover daggara huge traffic jam undi.",
+      "hinglish": "Road work ki wajah se flyover ke paas bahut heavy traffic jam hai.",
+      "id": "cm-022"
+    },
+    {
+      "domain": "travel",
+      "en": "Keep the boarding pass ready. Security will ask for it at the gate.",
+      "te": "బోర్డింగ్ పాస్ సిద్ధంగా ఉంచుకోండి. గేట్ వద్ద సెక్యూరిటీ అడుగుతుంది.",
+      "hi": "बोर्डिंग पास तैयार रखें। गेट पर सिक्योरिटी माँगेगी।",
+      "tenglish": "Boarding pass ready ga unchukondi. Gate vadda security adugutundi.",
+      "hinglish": "Boarding pass tayyar rakhen. Gate par security maangegi.",
+      "id": "cm-023"
+    },
+    {
+      "domain": "travel",
+      "en": "The auto driver is asking for fifty rupees more than the meter.",
+      "te": "ఆటో డ్రైవర్ మీటర్ కంటే యాభై రూపాయలు ఎక్కువ అడుగుతున్నాడు.",
+      "hi": "ऑटो वाला मीटर से पचास रुपये ज़्यादा माँग रहा है।",
+      "tenglish": "Auto driver meter kante yawbhai rupees ekkuva adugutunnadu.",
+      "hinglish": "Auto wala meter se pachaas rupaye zyada maang raha hai.",
+      "id": "cm-024"
+    },
+    {
+      "domain": "travel",
+      "en": "I will get off at the next signal and walk the last two hundred metres.",
+      "te": "తర్వాతి సిగ్నల్ వద్ద దిగి చివరి రెండు వందల మీటర్లు నడుస్తాను.",
+      "hi": "मैं अगले सिग्नल पर उतरकर आखिरी दो सौ मीटर पैदल चलूँगा।",
+      "tenglish": "Next signal vadda digi last rendu hundred metres nadustanu.",
+      "hinglish": "Main agle signal par utarkar last do sau meter walk karunga.",
+      "id": "cm-025"
+    },
+    {
+      "domain": "travel",
+      "en": "The flight is delayed by forty minutes because of weather in Hyderabad.",
+      "te": "హైదరాబాద్ వాతావరణం వల్ల విమానం నాలుగు పదుల నిమిషాలు ఆలస్యం అవుతోంది.",
+      "hi": "हैदराबाद के मौसम की वजह से फ्लाइट चालीस मिनट लेट है।",
+      "tenglish": "Hyderabad weather valla flight nalabhai minutes delay avuthundi.",
+      "hinglish": "Hyderabad ke mausam ki wajah se flight chalis minute late hai.",
+      "id": "cm-026"
+    },
+    {
+      "domain": "tech",
+      "en": "The Wi-Fi password is on the sticker behind the router.",
+      "te": "వైఫై పాస్‌వర్డ్ రౌటర్ వెనకాల ఉన్న స్టిక్కర్‌పై ఉంది.",
+      "hi": "वाई-फाई पासवर्ड राउटर के पीछे वाले स्टिकर पर है।",
+      "tenglish": "WiFi password router venakala unna sticker payi undi.",
+      "hinglish": "WiFi password router ke peeche wale sticker par hai.",
+      "id": "cm-027"
+    },
+    {
+      "domain": "tech",
+      "en": "My laptop battery died in the middle of the video call.",
+      "te": "వీడియో కాల్ మధ్యలోనే ల్యాప్‌టాప్ బ్యాటరీ అయిపోయింది.",
+      "hi": "वीडियो कॉल के बीच में ही लैपटॉप की बैटरी खत्म हो गई।",
+      "tenglish": "Video call madhyalone laptop battery aypoyindi.",
+      "hinglish": "Video call ke beech mein hi laptop ki battery khatam ho gayi.",
+      "id": "cm-028"
+    },
+    {
+      "domain": "tech",
+      "en": "Update the app first, otherwise the payment page will keep crashing.",
+      "te": "ముందు యాప్ అప్‌డేట్ చేయండి, లేకపోతే పేమెంట్ పేజీ క్రాష్ అవుతూనే ఉంటుంది.",
+      "hi": "पहले ऐप अपडेट करो, नहीं तो पेमेंट पेज बार-बार क्रैश करेगा।",
+      "tenglish": "Mundu app update cheyandi, lekapothe payment page crash avuthune untundi.",
+      "hinglish": "Pehle app update karo, nahi to payment page baar-baar crash karega.",
+      "id": "cm-029"
+    },
+    {
+      "domain": "tech",
+      "en": "I uploaded the PDF to the shared drive and sent you the link.",
+      "te": "పీడీఎఫ్‌ను షేర్డ్ డ్రైవ్‌లో అప్‌లోడ్ చేసి లింక్ పంపాను.",
+      "hi": "मैंने पीडीएफ शेयर्ड ड्राइव पर अपलोड करके लिंक भेज दिया है।",
+      "tenglish": "PDF ni shared drive lo upload chesi link pampanu.",
+      "hinglish": "Maine PDF shared drive par upload karke link bhej diya hai.",
+      "id": "cm-030"
+    },
+    {
+      "domain": "tech",
+      "en": "Don't click that message. It looks like a phishing attempt.",
+      "te": "ఆ మెసేజ్‌పై క్లిక్ చేయవద్దు. ఫిషింగ్ అటెంప్ట్ లా ఉంది.",
+      "hi": "उस मैसेज पर क्लिक मत करना। लगता है फ़िशिंग अटेंप्ट है।",
+      "tenglish": "Aa message pai click cheyavaddu. Phishing attempt la undi.",
+      "hinglish": "Us message par click mat karna. Lagta hai phishing attempt hai.",
+      "id": "cm-031"
+    },
+    {
+      "domain": "tech",
+      "en": "The printer in the hall is out of paper. I have loaded a new bundle.",
+      "te": "హాల్‌లోని ప్రింటర్‌లో కాగితం అయిపోయింది. కొత్త కట్ట పెట్టాను.",
+      "hi": "हॉल वाले प्रिंटर में पेपर खत्म हो गया था। मैंने नया बंडल डाल दिया है।",
+      "tenglish": "Hall lo printer lo paper aypoyindi. Kotha bundle pettenu.",
+      "hinglish": "Hall wale printer mein paper khatam ho gaya tha. Maine naya bundle daal diya hai.",
+      "id": "cm-032"
+    },
+    {
+      "domain": "tech",
+      "en": "Can you share your screen? I cannot see the error on my side.",
+      "te": "మీ స్క్రీన్ షేర్ చేయగలరా? ఈవైపు ఎర్రర్ కనిపించడం లేదు.",
+      "hi": "अपनी स्क्रीन शेयर कर सकते हो? मुझे उधर एरर नहीं दिख रहा।",
+      "tenglish": "Mee screen share cheyagalara? E vaitu error kanipinchadam ledu.",
+      "hinglish": "Apni screen share kar sakte ho? Mujhe udhar error nahi dikh raha.",
+      "id": "cm-033"
+    },
+    {
+      "domain": "tech",
+      "en": "I reset the router, but the internet is still very slow this evening.",
+      "te": "రౌటర్ రీసెట్ చేశాను, కానీ ఈ సాయంత్రం ఇంటర్నెట్ ఇంకా చాలా నెమ్మదిగా ఉంది.",
+      "hi": "मैंने राउटर रीसेट कर दिया, लेकिन आज शाम इंटरनेट अभी भी बहुत धीमा है।",
+      "tenglish": "Router reset chesanu, kani ee evening internet inka chaala slow ga undi.",
+      "hinglish": "Maine router reset kar diya, lekin aaj shaam internet abhi bhi bahut slow hai.",
+      "id": "cm-034"
+    },
+    {
+      "domain": "tech",
+      "en": "Back up your photos tonight. The phone storage is almost full.",
+      "te": "ఈ రాత్రి ఫోటోల బ్యాకప్ తీసుకోండి. ఫోన్ స్టోరేజ్ దాదాపు నిండిపోయింది.",
+      "hi": "आज रात फ़ोटो का बैकअप ले लेना। फ़ोन का स्टोरेज लगभग भर गया है।",
+      "tenglish": "Ee night photos backup teesukondi. Phone storage daadaapu full ayindi.",
+      "hinglish": "Aaj raat photos ka backup le lena. Phone ka storage lagbhag full ho gaya hai.",
+      "id": "cm-035"
+    },
+    {
+      "domain": "tech",
+      "en": "The new software update added a dark mode, but it broke the fonts.",
+      "te": "కొత్త సాఫ్ట్‌వేర్ అప్‌డేట్ డార్క్ మోడ్ తెచ్చింది, కానీ ఫాంట్లు పాడయ్యాయి.",
+      "hi": "नए सॉफ़्टवेयर अपडेट ने डार्क मोड जोड़ दिया, लेकिन फ़ॉन्ट खराब हो गए।",
+      "tenglish": "Kotha software update dark mode techindi, kani fonts paadayyayi.",
+      "hinglish": "Naye software update ne dark mode jod diya, lekin fonts kharab ho gaye.",
+      "id": "cm-036"
+    },
+    {
+      "domain": "work",
+      "en": "The standup is at 10:30. Please join with your camera on.",
+      "te": "స్టాండప్ 10:30కి ఉంది. కెమెరా ఆన్ చేసి జాయిన్ అవ్వండి.",
+      "hi": "स्टैंडअप 10:30 पर है। कैमरा ऑन करके जॉइन करना।",
+      "tenglish": "Standup 10:30 ki undi. Camera on chesi join avvandi.",
+      "hinglish": "Standup 10:30 par hai. Camera on karke join karna.",
+      "id": "cm-037"
+    },
+    {
+      "domain": "work",
+      "en": "I left a comment on the document. Can you review it before noon?",
+      "te": "డాక్యుమెంట్‌పై ఒక కామెంట్ పెట్టాను. మధ్యాహ్నం లోపు రివ్యూ చేయగలరా?",
+      "hi": "मैंने डॉक्यूमेंट पर एक कमेंट छोड़ा है। क्या आप दोपहर से पहले रिव्यू कर सकते हैं?",
+      "tenglish": "Document pai oka comment pettenu. Afternoon lopu review cheyagalara?",
+      "hinglish": "Maine document par ek comment chhoda hai. Kya aap dopahar se pehle review kar sakte hain?",
+      "id": "cm-038"
+    },
+    {
+      "domain": "work",
+      "en": "The client call slipped to 4 PM because their manager is traveling.",
+      "te": "క్లయింట్ మేనేజర్ ప్రయాణంలో ఉన్నందున కాల్ సాయంత్రం 4 గంటలకు జారింది.",
+      "hi": "क्लाइंट कॉल शाम 4 बजे खिसक गई क्योंकि उनके मैनेजर ट्रैवल पर हैं।",
+      "tenglish": "Client manager travel lo unnanduna call evening 4 ki jaarsindi.",
+      "hinglish": "Client call shaam 4 baje khisak gayi kyunki unke manager travel par hain.",
+      "id": "cm-039"
+    },
+    {
+      "domain": "work",
+      "en": "I will share the draft slides by tonight. Please don't circulate them yet.",
+      "te": "ఈ రాత్రికల్లా డ్రాఫ్ట్ స్లయిడ్స్ పంపిస్తాను. ఇంకా ఎవరితోనూ షేర్ చేయవద్దు.",
+      "hi": "मैं आज रात तक ड्राफ्ट स्लाइड्स भेज दूँगा। अभी उन्हें सर्कुलेट मत करना।",
+      "tenglish": "Ee ratiki draft slides pampistanu. Inka evvarithonu share cheyavaddu.",
+      "hinglish": "Main aaj raat tak draft slides bhej dunga. Abhi unhe circulate mat karna.",
+      "id": "cm-040"
+    },
+    {
+      "domain": "work",
+      "en": "The office is closed tomorrow for the public holiday, so we will work from home.",
+      "te": "రేపు పబ్లిక్ హాలిడే కాబట్టి ఆఫీసు మూసి ఉంటుంది, ఇంటి నుంచే పని చేస్తాం.",
+      "hi": "कल पब्लिक हॉलिडे है इसलिए ऑफिस बंद रहेगा, हम घर से काम करेंगे।",
+      "tenglish": "Repu public holiday kabatti office close untundi, inti nunche work chestam.",
+      "hinglish": "Kal public holiday hai isliye office band rahega, hum ghar se work karenge.",
+      "id": "cm-041"
+    },
+    {
+      "domain": "work",
+      "en": "Please raise a ticket if the login page fails again after the release.",
+      "te": "రిలీజ్ తర్వాత లాగిన్ పేజీ మళ్లీ ఫెయిల్ అయితే టికెట్ రైజ్ చేయండి.",
+      "hi": "रिलीज़ के बाद लॉगिन पेज फिर से फेल हो तो टिकट राइज़ कर देना।",
+      "tenglish": "Release tarvata login page malli fail ayithe ticket raise cheyandi.",
+      "hinglish": "Release ke baad login page phir se fail ho to ticket raise kar dena.",
+      "id": "cm-042"
+    },
+    {
+      "domain": "work",
+      "en": "I am on leave on Friday. Priya will cover the on-call shift.",
+      "te": "శుక్రవారం నేను సెలవులో ఉంటాను. ఆన్‌కాల్ షిఫ్ట్ ప్రియా చూసుకుంటారు.",
+      "hi": "शुक्रवार को मैं छुट्टी पर हूँ। ऑन-कॉल शिफ्ट प्रिया संभालेंगी।",
+      "tenglish": "Friday nenu leave lo untanu. On-call shift Priya choosukuntaru.",
+      "hinglish": "Friday ko main chhutti par hoon. On-call shift Priya sambhalengi.",
+      "id": "cm-043"
+    },
+    {
+      "domain": "work",
+      "en": "The spreadsheet has the wrong formula in the tax column. I have fixed it.",
+      "te": "స్ప్రెడ్‌షీట్‌లో టాక్స్ కాలమ్‌లో తప్పు ఫార్ములా ఉంది. నేను సరిచేశాను.",
+      "hi": "स्प्रेडशीट के टैक्स कॉलम में गलत फ़ॉर्मूला था। मैंने उसे ठीक कर दिया है।",
+      "tenglish": "Spreadsheet lo tax column lo tappu formula undi. Nenu saricheshanu.",
+      "hinglish": "Spreadsheet ke tax column mein galat formula tha. Maine use theek kar diya hai.",
+      "id": "cm-044"
+    },
+    {
+      "domain": "education",
+      "en": "The exam starts at 9 AM. Don't forget your hall ticket and a blue pen.",
+      "te": "పరీక్ష ఉదయం 9కి మొదలవుతుంది. హాల్ టికెట్ మరియు నీలి పెన్ను మర్చిపోకండి.",
+      "hi": "परीक्षा सुबह 9 बजे शुरू होगी। हॉल टिकट और नीला पेन मत भूलना।",
+      "tenglish": "Exam morning 9 ki start avuthundi. Hall ticket mariyu blue pen marchipokandi.",
+      "hinglish": "Exam subah 9 baje shuru hogi. Hall ticket aur blue pen mat bhoolna.",
+      "id": "cm-045"
+    },
+    {
+      "domain": "education",
+      "en": "The teacher asked us to submit the assignment as a PDF, not as images.",
+      "te": "టీచర్ అసైన్‌మెంట్‌ను ఇమేజెస్‌గా కాకుండా పీడీఎఫ్‌గా సమర్పించమన్నారు.",
+      "hi": "टीचर ने कहा है कि असाइनमेंट इमेज में नहीं, पीडीएफ में सबमिट करना है।",
+      "tenglish": "Teacher assignment ni images ga kaakunda PDF ga submit cheymannaru.",
+      "hinglish": "Teacher ne kaha hai ki assignment images mein nahi, PDF mein submit karna hai.",
+      "id": "cm-046"
+    },
+    {
+      "domain": "education",
+      "en": "The coaching class was postponed because the tutor had a fever.",
+      "te": "ట్యూటర్‌కు జ్వరం రావడంతో కోచింగ్ క్లాస్ వాయిదా పడింది.",
+      "hi": "ट्यूटर को बुखार होने की वजह से कोचिंग क्लास स्थगित हो गई।",
+      "tenglish": "Tutor ku jwaram ravadam tho coaching class postpone ayindi.",
+      "hinglish": "Tutor ko bukhar hone ki wajah se coaching class postpone ho gayi.",
+      "id": "cm-047"
+    },
+    {
+      "domain": "health",
+      "en": "The clinic opens at 5 PM. Carry the old prescription and your ID card.",
+      "te": "క్లినిక్ సాయంత్రం 5కి తెరుచుకుంటుంది. పాత ప్రిస్క్రిప్షన్ మరియు ఐడీ కార్డు తీసుకెళ్లండి.",
+      "hi": "क्लिनिक शाम 5 बजे खुलता है। पुरानी प्रिस्क्रिप्शन और आईडी कार्ड ले जाना।",
+      "tenglish": "Clinic evening 5 ki open avuthundi. Pata prescription mariyu ID card teesukellandi.",
+      "hinglish": "Clinic shaam 5 baje khulta hai. Purani prescription aur ID card le jaana.",
+      "id": "cm-048"
+    },
+    {
+      "domain": "health",
+      "en": "I have a slight fever, so I am staying home and drinking more water.",
+      "te": "నాకు కాస్త జ్వరం ఉంది, కాబట్టి ఇంట్లోనే ఉండి ఎక్కువ నీళ్లు తాగుతున్నాను.",
+      "hi": "मुझे हल्का बुखार है, इसलिए मैं घर पर ही रहकर ज़्यादा पानी पी रहा हूँ।",
+      "tenglish": "Naku kastha jwaram undi, kabatti intlone undi ekkuva neellu tagutunna.",
+      "hinglish": "Mujhe halka bukhar hai, isliye main ghar par hi rehkar zyada paani pee raha hoon.",
+      "id": "cm-049"
+    },
+    {
+      "domain": "health",
+      "en": "The pharmacy did not have that tablet. They asked us to come tomorrow morning.",
+      "te": "ఫార్మసీలో ఆ మాత్ర లేదు. రేపు ఉదయం రమ్మన్నారు.",
+      "hi": "फार्मेसी में वो गोली नहीं थी। उन्होंने कल सुबह आने को कहा।",
+      "tenglish": "Pharmacy lo aa tablet ledu. Repu morning ramannaru.",
+      "hinglish": "Pharmacy mein wo tablet nahi thi. Unhone kal subah aane ko kaha.",
+      "id": "cm-050"
+    },
+    {
+      "domain": "health",
+      "en": "Take the medicine after food, twice a day, for five days.",
+      "te": "ఈ మందు భోజనం తర్వాత, రోజుకు రెండుసార్లు, ఐదు రోజుల పాటు తీసుకోండి.",
+      "hi": "यह दवा खाने के बाद, दिन में दो बार, पाँच दिनों तक लेनी है।",
+      "tenglish": "Ee medicine food tarvata, rojuku rendu saarlu, aidu rojulu paatu teesukondi.",
+      "hinglish": "Yeh dawa khane ke baad, din mein do baar, paanch din tak leni hai.",
+      "id": "cm-051"
+    },
+    {
+      "domain": "shopping",
+      "en": "This shirt is a size smaller. Do you have the next size in blue?",
+      "te": "ఈ చొక్కా ఒక సైజు చిన్నగా ఉంది. నీలం రంగులో తర్వాతి సైజు ఉందా?",
+      "hi": "यह शर्ट एक साइज़ छोटी है। क्या नीले रंग में अगला साइज़ है?",
+      "tenglish": "Ee shirt oka size chinnaga undi. Blue colour lo next size unda?",
+      "hinglish": "Yeh shirt ek size chhoti hai. Kya blue colour mein next size hai?",
+      "id": "cm-052"
+    },
+    {
+      "domain": "shopping",
+      "en": "The online order will be delivered tomorrow between 2 and 4 PM.",
+      "te": "ఆన్‌లైన్ ఆర్డర్ రేపు మధ్యాహ్నం 2 నుంచి 4 గంటల మధ్య డెలివరీ అవుతుంది.",
+      "hi": "ऑनलाइन ऑर्डर कल दोपहर 2 से 4 बजे के बीच डिलीवर होगा।",
+      "tenglish": "Online order repu afternoon 2 nunchi 4 madhya delivery avuthundi.",
+      "hinglish": "Online order kal dopahar 2 se 4 baje ke beech deliver hoga.",
+      "id": "cm-053"
+    },
+    {
+      "domain": "shopping",
+      "en": "I returned the earphones because the left side was not working.",
+      "te": "ఎడమ వైపు పనిచేయకపోవడంతో ఇయర్‌ఫోన్లు రిటర్న్ చేశాను.",
+      "hi": "मैंने इयरफ़ोन वापस कर दिए क्योंकि लेफ्ट साइड काम नहीं कर रहा था।",
+      "tenglish": "Left side panicheyakapovadam tho earphones return chesanu.",
+      "hinglish": "Maine earphones wapas kar diye kyunki left side kaam nahi kar raha tha.",
+      "id": "cm-054"
+    },
+    {
+      "domain": "shopping",
+      "en": "There is a discount on rice if you buy five kilograms or more.",
+      "te": "ఐదు కిలోలు లేదా అంతకంటే ఎక్కువ బియ్యం కొంటే డిస్కౌంట్ ఉంది.",
+      "hi": "पाँच किलो या उससे ज़्यादा चावल लेने पर डिस्काउंट है।",
+      "tenglish": "Aidu kilos leda antakante ekkuva rice konthe discount undi.",
+      "hinglish": "Paanch kilo ya usse zyada chawal lene par discount hai.",
+      "id": "cm-055"
+    },
+    {
+      "domain": "bills",
+      "en": "The electricity bill is due on the 15th. I will pay it online tonight.",
+      "te": "కరెంట్ బిల్లు 15న గడువు. ఈ రాత్రి ఆన్‌లైన్‌లో చెల్లిస్తాను.",
+      "hi": "बिजली बिल 15 तारीख को देय है। मैं आज रात ऑनलाइन भुगतान कर दूँगा।",
+      "tenglish": "Current bill 15 na due. Ee night online lo chellistanu.",
+      "hinglish": "Bijli bill 15 tareekh ko due hai. Main aaj raat online payment kar dunga.",
+      "id": "cm-056"
+    },
+    {
+      "domain": "bills",
+      "en": "The broadband plan expired yesterday, so the speed has dropped.",
+      "te": "బ్రాడ్‌బాండ్ ప్లాన్ నిన్ననే అయిపోయింది, కాబట్టి స్పీడ్ పడిపోయింది.",
+      "hi": "ब्रॉडबैंड प्लान कल ही खत्म हो गया, इसलिए स्पीड गिर गई है।",
+      "tenglish": "Broadband plan ninnane expire ayindi, kabatti speed padipoyindi.",
+      "hinglish": "Broadband plan kal hi expire ho gaya, isliye speed gir gayi hai.",
+      "id": "cm-057"
+    },
+    {
+      "domain": "bills",
+      "en": "I transferred the rent to the landlord's account and saved the receipt.",
+      "te": "ఇంటి అద్దె యజమాని ఖాతాలోకి ట్రాన్స్‌ఫర్ చేసి రసీదు సేవ్ చేశాను.",
+      "hi": "मैंने किराया मकान मालिक के अकाउंट में ट्रांसफर करके रसीद सेव कर ली है।",
+      "tenglish": "Inti adde landlord account loki transfer chesi receipt save chesanu.",
+      "hinglish": "Maine kiraya makan malik ke account mein transfer karke receipt save kar li hai.",
+      "id": "cm-058"
+    },
+    {
+      "domain": "bills",
+      "en": "The water bill looks higher than last month. Can you check the meter reading?",
+      "te": "నీటి బిల్లు పోయిన నెల కంటే ఎక్కువగా ఉంది. మీటర్ రీడింగ్ చూడగలవా?",
+      "hi": "पानी का बिल पिछले महीने से ज़्यादा लग रहा है। मीटर रीडिंग चेक कर सकते हो?",
+      "tenglish": "Neeti bill poyina month kante ekkuvaga undi. Meter reading choodagalava?",
+      "hinglish": "Paani ka bill pichhle mahine se zyada lag raha hai. Meter reading check kar sakte ho?",
+      "id": "cm-059"
+    },
+    {
+      "domain": "daily",
+      "en": "The kids have a school picnic on Saturday. We need to pack snacks and water.",
+      "te": "పిల్లలకు శనివారం స్కూల్ పిక్నిక్ ఉంది. స్నాక్స్ మరియు నీళ్లు ప్యాక్ చేయాలి.",
+      "hi": "शनिवार को बच्चों की स्कूल पिकनिक है। स्नैक्स और पानी पैक करने हैं।",
+      "tenglish": "Pillalaku Saturday school picnic undi. Snacks mariyu neellu pack cheyali.",
+      "hinglish": "Shanivar ko bachchon ki school picnic hai. Snacks aur paani pack karne hain.",
+      "id": "cm-060"
+    },
+    {
+      "domain": "daily",
+      "en": "I will pick up the clothes from the laundry on the way back from work.",
+      "te": "ఆఫీసు నుంచి తిరిగి వస్తూ లాండ్రీ నుంచి బట్టలు తీసుకువస్తాను.",
+      "hi": "मैं दफ़्तर से लौटते समय लॉन्ड्री से कपड़े ले आऊँगा।",
+      "tenglish": "Office nunchi tirigi vastu laundry nunchi battalu teesukuvastanu.",
+      "hinglish": "Main daftar se lauhte samay laundry se kapde le aaunga.",
+      "id": "cm-061"
+    },
+    {
+      "domain": "city",
+      "en": "The exhibition at the museum is free this weekend, but you still need a pass.",
+      "te": "ఈ వారాంతం మ్యూజియంలోని ఎగ్జిబిషన్ ఉచితం, కానీ పాస్ మాత్రం కావాలి.",
+      "hi": "इस वीकेंड म्यूज़ियम की एग्ज़िबिशन मुफ़्त है, लेकिन पास फिर भी चाहिए।",
+      "tenglish": "Ee weekend museum lo exhibition free, kani pass maathram kaavali.",
+      "hinglish": "Is weekend museum ki exhibition free hai, lekin pass phir bhi chahiye.",
+      "id": "cm-062"
+    },
+    {
+      "domain": "city",
+      "en": "Street lights on our lane have been out for three days. I have complained twice.",
+      "te": "మా లేన్‌లో స్ట్రీట్ లైట్లు మూడు రోజులుగా లేవు. రెండుసార్లు ఫిర్యాదు చేశాను.",
+      "hi": "हमारी लेन में स्ट्रीट लाइट तीन दिन से बंद हैं। मैं दो बार शिकायत कर चुका हूँ।",
+      "tenglish": "Maa lane lo street lights moodu rojula nundi levu. Rendusaarlu complaint chesanu.",
+      "hinglish": "Hamari lane mein street lights teen din se band hain. Main do baar shikayat kar chuka hoon.",
+      "id": "cm-063"
+    },
+    {
+      "domain": "family",
+      "en": "Amma asked us to come home early for dinner on Sunday.",
+      "te": "ఆదివారం డిన్నర్‌కు త్వరగా ఇంటికి రమ్మని అమ్మ చెప్పింది.",
+      "hi": "अम्मा ने कहा है कि रविवार को डिनर के लिए जल्दी घर आ जाना।",
+      "tenglish": "Sunday dinner ku twaraga intiki rammani Amma cheppindi.",
+      "hinglish": "Amma ne kaha hai ki Ravivar ko dinner ke liye jaldi ghar aa jaana.",
+      "id": "cm-064"
+    },
+    {
+      "domain": "family",
+      "en": "Please call your uncle once. He has been trying to reach you all morning.",
+      "te": "ఒక్కసారి మామగారికి ఫోన్ చెయ్యి. ఉదయం నుంచి నీకు ఫోన్ చేస్తున్నారు.",
+      "hi": "एक बार अपने अंकल को कॉल कर लेना। वो सुबह से तुम्हें पहुँचने की कोशिश कर रहे हैं।",
+      "tenglish": "Okkasaari Mamagariki phone cheyyi. Morning nunchi neeku phone chestunnaru.",
+      "hinglish": "Ek baar apne uncle ko call kar lena. Wo subah se tumhe reach karne ki koshish kar rahe hain.",
+      "id": "cm-065"
+    },
+    {
+      "domain": "family",
+      "en": "We watched the match together, and then the lights went out for an hour.",
+      "te": "మేము కలిసి మ్యాచ్ చూశాం, ఆ తర్వాత ఒక గంటపాటు లైట్లు పోయాయి.",
+      "hi": "हमने साथ में मैच देखा, और उसके बाद एक घंटे के लिए लाइट चली गई।",
+      "tenglish": "Memu kalisi match choosam, aa tarvata oka hour paatu lights poyayi.",
+      "hinglish": "Humne saath mein match dekha, aur uske baad ek ghante ke liye lights chali gayi.",
+      "id": "cm-066"
+    },
+    {
+      "domain": "daily",
+      "en": "The courier arrived while I was in the shower, so I missed the doorbell.",
+      "te": "నేను స్నానం చేస్తుండగా కొరియర్ వచ్చింది, దాంతో డోర్ బెల్ వినిపించలేదు.",
+      "hi": "मैं नहा रहा था तभी कूरियर आ गया, इसलिए मुझे डोरबेल नहीं सुनाई दी।",
+      "tenglish": "Nenu snanam chestundaga courier vachindi, daanto doorbell vinipinchedaledu.",
+      "hinglish": "Main naha raha tha tabhi courier aa gaya, isliye mujhe doorbell nahi sunai di.",
+      "id": "cm-067"
+    },
+    {
+      "domain": "daily",
+      "en": "Lock the back door before you sleep. I left it open after taking out the trash.",
+      "te": "నిద్రపోయేముందు వెనక గుమ్మం తాళం వేయి. చెత్త పారేసి తెరచి పెట్టాను.",
+      "hi": "सोने से पहले पिछला दरवाज़ा लॉक कर देना। कचरा फेंकने के बाद मैं उसे खुला छोड़ आया था।",
+      "tenglish": "Nidrapoye mundu venaka gummmam lock cheyyi. Chetta paresi open pettanu.",
+      "hinglish": "Sone se pehle peechla darwaza lock kar dena. Kachra phenkne ke baad main use khula chhod aaya tha.",
+      "id": "cm-068"
+    },
+    {
+      "domain": "tech",
+      "en": "The meeting link is in the calendar invite. Don't join the old one from last week.",
+      "te": "మీటింగ్ లింక్ క్యాలెండర్ ఇన్‌వైట్‌లో ఉంది. పోయిన వారం దాన్ని జాయిన్ కావద్దు.",
+      "hi": "मीटिंग लिंक कैलेंडर इनवाइट में है। पिछले हफ़्ते वाला लिंक जॉइन मत करना।",
+      "tenglish": "Meeting link calendar invite lo undi. Poyina week dani join kaavaddu.",
+      "hinglish": "Meeting link calendar invite mein hai. Pichhle hafte wala link join mat karna.",
+      "id": "cm-069"
+    },
+    {
+      "domain": "work",
+      "en": "We need a shorter summary. The current version is two pages too long.",
+      "te": "మనకు చిన్న సమ్మరీ కావాలి. ప్రస్తుత వెర్షన్ రెండు పేజీలు పొడవుగా ఉంది.",
+      "hi": "हमें छोटा समरी चाहिए। मौजूदा वर्शन दो पेज लंबा है।",
+      "tenglish": "Manaku chinna summary kaavali. Present version rendu pages podavuga undi.",
+      "hinglish": "Humein chhota summary chahiye. Current version do page lamba hai.",
+      "id": "cm-070"
+    },
+    {
+      "domain": "food",
+      "en": "The restaurant accepted only cash, so I had to walk to the nearby ATM.",
+      "te": "రెస్టారెంట్‌లో కేశ్ మాత్రమే తీసుకున్నారు, కాబట్టి దగ్గరి ఏటీఎం‌కు నడవాల్సి వచ్చింది.",
+      "hi": "रेस्टोरेंट में सिर्फ़ कैश लिया जा रहा था, इसलिए पास के एटीएम तक चलना पड़ा।",
+      "tenglish": "Restaurant lo cash maathrame teesukunnaru, kabatti daggari ATM ku nadavali vachindi.",
+      "hinglish": "Restaurant mein sirf cash liya ja raha tha, isliye paas ke ATM tak chalna pada.",
+      "id": "cm-071"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "results/flores-rerun/counts_o200k_base.json": "fbcccd570fa645e839b625a3df850dce26756e03c876332c8f7ae4f60c5fb0d4",
+  "results/flores-rerun/counts_Sarvam-1.json": "48e1242aee115d95bfc94d16d01fae61717a61fb7b6eee64acc560b604563515",
+  "results/flores-rerun/counts_Gemma-3-1B.json": "ef193e328d056da4fbef0a7d88ba85fff09119106f3a53a084aa31903d0501b3",
+  "results/flores-rerun/counts_Qwen3-1.7B.json": "9f3043b8d837e62df1019121ca790678d9528b155cf54f244ca1db90b9caabc7",
+  "results/flores-rerun/counts_cl100k_base.json": "ac02d85f1414546eadd7798458ffab0b01d85a26f69bdd7c94a811782b201036"
+}

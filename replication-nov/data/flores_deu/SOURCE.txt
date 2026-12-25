@@ -1,0 +1,1 @@
+source: same flores200.tar.gz as the October run / https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz
